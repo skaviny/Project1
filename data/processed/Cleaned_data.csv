@@ -1,0 +1,16 @@
+Age,Gender,City,Product,Category,Purchase_Amount,Purchase_Date,Payment_Method
+23,Male,Chennai,Smartphone,Electronics,15000,2025-03-01,UPI
+31,Female,Coimbatore,Saree,Clothing,2500,2025-03-02,Card
+27,Male,Madurai,Laptop,Electronics,55000,2025-03-03,Net_Banking
+22,Female,Trichy,Handbag,Accessories,1800,2025-03-04,Cash
+35,Male,Salem,Refrigerator,Electronics,30000,2025-03-05,EMI
+29,Female,Chennai,Jeans,Clothing,2000,2025-03-06,UPI
+41,Male,Coimbatore,TV,Electronics,40000,2025-03-07,Card
+26,Female,Madurai,Makeup Kit,Beauty,1500,2025-03-08,UPI
+33,Male,Trichy,Shoes,Footwear,2200,2025-03-09,Cash
+24,Female,Salem,Watch,Accessories,3000,2025-03-10,Net_Banking
+28,Male,Chennai,Tablet,Electronics,20000,2025-03-11,UPI
+36,Female,Coimbatore,Dress,Clothing,3500,2025-03-12,Card
+30,Male,Madurai,Headphones,Electronics,2500,2025-03-13,UPI
+21,Female,Trichy,Sandals,Footwear,1200,2025-03-14,Cash
+39,Male,Salem,Washing Machine,Electronics,28000,2025-03-15,EMI

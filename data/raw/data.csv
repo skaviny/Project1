@@ -1,0 +1,16 @@
+Customer_ID,Age,Gender,City,Product,Category,Purchase_Amount,Purchase_Date,Payment_Method
+C001,23,Male,Chennai,Smartphone,Electronics,15000,2025-03-01,UPI
+C002,31,Female,Coimbatore,Saree,Clothing,2500,2025-03-02,Card
+C003,27,Male,Madurai,Laptop,Electronics,55000,2025-03-03,Net Banking
+C004,22,Female,Trichy,Handbag,Accessories,1800,2025-03-04,Cash
+C005,35,Male,Salem,Refrigerator,Electronics,30000,2025-03-05,EMI
+C006,29,Female,Chennai,Jeans,Clothing,2000,2025-03-06,UPI
+C007,41,Male,Coimbatore,TV,Electronics,40000,2025-03-07,Card
+C008,26,Female,Madurai,Makeup Kit,Beauty,1500,2025-03-08,UPI
+C009,33,Male,Trichy,Shoes,Footwear,2200,2025-03-09,Cash
+C010,24,Female,Salem,Watch,Accessories,3000,2025-03-10,Net Banking
+C011,28,Male,Chennai,Tablet,Electronics,20000,2025-03-11,UPI
+C012,36,Female,Coimbatore,Dress,Clothing,3500,2025-03-12,Card
+C013,30,Male,Madurai,Headphones,Electronics,2500,2025-03-13,UPI
+C014,21,Female,Trichy,Sandals,Footwear,1200,2025-03-14,Cash
+C015,39,Male,Salem,Washing Machine,Electronics,28000,2025-03-15,EMI
